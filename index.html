@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesan Associates | LIC & Star Health Insurance Advisor Madurai</title>
+    <meta name="description" content="Ganesan Associates is a trusted LIC and Star Health insurance advisory service in Madurai. Get personalized life, retirement, and health insurance planning from S. Ganesh Murugan, LIC D.M. Club Member.">
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">GANESAN</span> ASSOCIATES
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#lic-services" class="nav-link">LIC Insurance</a>
+                <a href="#health-services" class="nav-link">Star Health</a>
+                <a href="#additional-services" class="nav-link">Servicing</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#why-choose-us" class="nav-link">Why Us</a>
+                <a href="#contact" class="nav-link nav-btn-contact">Contact Now</a>
+            </nav>
+            <div class="header-right">
+                <a href="tel:+919171938991" class="header-phone-btn">
+                    <svg viewBox="0 0 24 24" class="icon-phone"><path fill="currentColor" d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+                    <span>91719 38991</span>
+                </a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU DRAWER OVERLAY -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-trust">
+                    <svg viewBox="0 0 24 24" class="icon-verified"><path fill="currentColor" d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4M11,16.5L7.5,13L8.91,11.59L11,13.67L15.09,9.59L16.5,11L11,16.5Z"/></svg>
+                    <span>LIC & STAR HEALTH ADVISORY SERVICES</span>
+                </div>
+                <h1 class="hero-title">Protect Your Family's Future with Trusted Insurance Solutions</h1>
+                <p class="hero-subtitle">Expert LIC Life Insurance and Star Health Insurance Services tailored for individuals, families, children, and senior citizens.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary btn-lg">Get Free Consultation</a>
+                    <a href="https://wa.me/9171938991?text=Hello%20Ganesan%20Associates,%20I%20would%20like%20to%20know%20more%20about%20your%20LIC%20and%20Star%20Health%20insurance%20plans." target="_blank" class="btn btn-outline btn-lg btn-whatsapp-hero">
+                        <svg viewBox="0 0 24 24" class="icon-wa"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-3.53 4.86c-.2-.45-.4-.46-.59-.47-.15-.01-.33-.01-.51-.01-.18 0-.47.07-.72.34-.25.27-.96.94-.96 2.3 0 1.36.99 2.67 1.13 2.86.14.19 1.95 2.97 4.72 4.17.66.29 1.17.46 1.57.59.66.21 1.26.18 1.73.11.53-.08 1.63-.66 1.86-1.3.23-.64.23-1.18.16-1.3-.07-.11-.27-.18-.57-.33-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.42-1.49-.89-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.34.45-.51.15-.17.2-.29.3-.49.1-.2.05-.38-.02-.53-.07-.15-.59-1.42-.81-1.97z"/></svg>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-lbl">Claim Settlement Support</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">1000+</span>
+                        <span class="stat-lbl">Policies Maintained</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">DM Club</span>
+                        <span class="stat-lbl">LIC Member Status</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-area">
+                <div class="hero-image-wrapper">
+                    <img src="images/profile_card.jpg" alt="S. Ganesh Murugan - LIC & Star Health Insurance Advisor" class="hero-profile-img">
+                    <div class="floating-badge badge-advisor">
+                        <div class="badge-icon">⭐</div>
+                        <div class="badge-txt">
+                            <h4>S. GANESH MURUGAN</h4>
+                            <p>DM Club Member, Madurai</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">WHO WE ARE</span>
+                <h2 class="section-title">About GANESAN ASSOCIATES</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content-left">
+                    <h3 class="about-lead">Your Trusted Partner in Secure Financial Planning & Health Protection</h3>
+                    <p class="about-desc">
+                        GANESAN ASSOCIATES is a premier insurance advisory firm based in the historic city of Madurai, specializing in tailored <strong>LIC Life Insurance</strong> and <strong>Star Health Insurance</strong> solutions. We hold a prestigious status as an active <strong>LIC D.M. Club Member</strong>, representing our dedication, volume of policies serviced, and top-tier professionalism in the field.
+                    </p>
+                    <p class="about-desc">
+                        We assist individuals and families in securing their financial future through expert, customized portfolio planning. From securing children's educational funds and designing robust retirement plans to establishing robust health blankets for senior citizens, our core focus lies in delivering <strong>honest guidance, highly transparent services, and lifetime claim assistance.</strong>
+                    </p>
+
+                    <div class="core-values-grid">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg viewBox="0 0 24 24" class="val-svg"><path fill="currentColor" d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5L12 1zm0 2.18l7 3.12v4.88c0 4.22-2.77 8.24-7 9.4-4.23-1.16-7-5.18-7-9.4V6.3l7-3.12zM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm-3.5 6c-.83 0-1.5.67-1.5 1.5v.5h10v-.5c0-.83-.67-1.5-1.5-1.5h-7z"/></svg>
+                            </div>
+                            <div class="value-text">
+                                <h4>Reliable Integrity</h4>
+                                <p>Unbiased advisory built solely on client-focused requirements.</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg viewBox="0 0 24 24" class="val-svg"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12A10 10 0 0 0 12 22A10 10 0 0 0 22 12A10 10 0 0 0 12 2M12 4A8 8 0 0 1 20 12A8 8 0 0 1 12 20A8 8 0 0 1 4 12A8 8 0 0 1 12 4M12 6E8 8A1.5 1.5 0 0 0 10.5 7.5V11H7.5A1.5 1.5 0 0 0 6 12.5A1.5 1.5 0 0 0 7.5 14H10.5V17.5A1.5 1.5 0 0 0 12 19A1.5 1.5 0 0 0 13.5 17.5V14H16.5A1.5 1.5 0 0 0 18 12.5A1.5 1.5 0 0 0 16.5 11H13.5V7.5A1.5 1.5 0 0 0 12 6Z"/></svg>
+                            </div>
+                            <div class="value-text">
+                                <h4>Instant Support</h4>
+                                <p>Direct assistance when you need it most—especially during claim settlement phases.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content-right">
+                    <div class="office-preview-box">
+                        <img src="images/office_group.jpg" alt="Ganesan Associates Madurai Office Team" class="office-group-img">
+                        <div class="office-caption">
+                            <h4>Ganesan Associates Team in Madurai Office</h4>
+                            <p>Providing committed services since inception.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LIC INSURANCE SERVICES -->
+    <section class="services-section lic-bg" id="lic-services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline tag-lic">LIFE SECURED BY LIC</span>
+                <h2 class="section-title">LIC Life Insurance Services</h2>
+                <p class="section-subtitle">Comprehensive financial products from the Life Insurance Corporation of India to ensure complete financial safety and growth.</p>
+                <div class="title-underline underline-yellow"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <h3>Life Insurance Protection</h3>
+                    <p>Standard life covers offering significant financial compensation to your family in times of extreme uncertainty.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3m0 14.5L6.5 14.5v-2.3L12 15.2l5.5-3v2.3L12 17.5M12 12.3L5.3 8.7L12 5l6.7 3.7L12 12.3z"/></svg>
+                    </div>
+                    <h3>Child Education Plans</h3>
+                    <p>Smart savings programs specifically tailored to fund your child's prestigious higher education and career dreams.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                    </div>
+                    <h3>Retirement & Pension Plans</h3>
+                    <p>Build a secure, steady post-retirement pension system to maintain complete independence during senior years.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/></svg>
+                    </div>
+                    <h3>Savings & Investment Plans</h3>
+                    <p>Medium and long-term secure wealth accumulation schemes backed with sovereign government guarantees.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2A10 10 0 0 1 22 12A10 10 0 0 1 12 22A10 10 0 0 1 2 12A10 10 0 0 1 12 2M12 4A8 8 0 0 0 4 12A8 8 0 0 0 12 20A8 8 0 0 0 20 12A8 8 0 0 0 12 4M12 6A6 6 0 0 1 18 12A6 6 0 0 1 12 18A6 6 0 0 1 6 12A6 6 0 0 1 12 6M12 8A4 4 0 0 0 8 12A4 4 0 0 0 12 16A4 4 0 0 0 16 12A4 4 0 0 0 12 8Z"/></svg>
+                    </div>
+                    <h3>Money Back Policies</h3>
+                    <p>Guaranteed periodic survival cash payouts alongside full life risk coverage features.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M13 14H11V9H13V14M13 18H11V16H13V18M1 21H23L12 2L1 21Z"/></svg>
+                    </div>
+                    <h3>Term Insurance Plans</h3>
+                    <p>High-value financial protection policies at minimal, highly affordable premium rates.</p>
+                </div>
+                <!-- Card 7 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6h-6z"/></svg>
+                    </div>
+                    <h3>ULIP Plans</h3>
+                    <p>Unit Linked Insurance Plans that merge wealth appreciation opportunities with safety nets.</p>
+                </div>
+                <!-- Card 8 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    </div>
+                    <h3>Loan Against Policy</h3>
+                    <p>Instant financial liquidity support at low interest rates using your active LIC policies as collateral.</p>
+                </div>
+                <!-- Card 9 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                    </div>
+                    <h3>Policy Revival Services</h3>
+                    <p>Full support in restoring lapsed plans with optimized cost paths and simplified documentation.</p>
+                </div>
+                <!-- Card 10 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+                    </div>
+                    <h3>Nomination & Alteration</h3>
+                    <p>Professional guidance for shifting nominations, modifying terms, or updating premium frequency channels.</p>
+                </div>
+                <!-- Card 11 -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                    </div>
+                    <h3>Death Claim Settlement Assistance</h3>
+                    <p>Providing quick claim processing support to families in their most challenging times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. STAR HEALTH INSURANCE SERVICES -->
+    <section class="services-section health-bg" id="health-services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline tag-star">HEALTH FIRST BY STAR HEALTH</span>
+                <h2 class="section-title">Star Health Insurance Services</h2>
+                <p class="section-subtitle">India's leading standalone health insurance provider solutions ensuring comprehensive protection against medical inflation.</p>
+                <div class="title-underline underline-blue"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+                    </div>
+                    <h3>Individual Health Insurance</h3>
+                    <p>Personalized health blankets protecting a single life with rich customized benefits.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                    </div>
+                    <h3>Family Floater Plans</h3>
+                    <p>One comprehensive health cover securing all members of your immediate family under a unified premium.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 22A10 10 0 0 1 2 12A10 10 0 0 1 12 2A10 10 0 0 1 22 12A10 10 0 0 1 12 22M12 4a8 8 0 0 0-8 8a8 8 0 0 0 8 8a8 8 0 0 0 8-8a8 8 0 0 0-8-8m1 13h-2v-2h2v2m0-4h-2V7h2v6z"/></svg>
+                    </div>
+                    <h3>Senior Citizen Health Plans</h3>
+                    <p>Designed specially for parents and elderly citizens, with high entry-age limits and co-payment relief options.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 3c-1.2 0-2.4 1.1-2.4 2.5v12.1c0 1.4 1.2 2.4 2.4 2.4s2.4-1 2.4-2.4V5.5c0-1.4-1.2-2.5-2.4-2.5z"/></svg>
+                    </div>
+                    <h3>Critical Illness Cover</h3>
+                    <p>Large lump-sum financial support on detection of serious chronic illnesses to ease heavy medication expenditures.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01c-1.87-1.87-4.36-2.9-7.01-2.9z"/></svg>
+                    </div>
+                    <h3>Cancer Care Plans</h3>
+                    <p>Dedicated modern cancer therapies and surgical intervention costs secured with standalone customized covers.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <h3>Cardiac Care Plans</h3>
+                    <p>Specifically engineered for heart patients, covering critical cardiological surgeries and inpatient procedures.</p>
+                </div>
+                <!-- Card 7 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2c1.1 0 2 .9 2 2v2.2C17.6 7 20 10.2 20 14c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-3.8 2.4-7 6-7.8V4c0-1.1.9-2 2-2z"/></svg>
+                    </div>
+                    <h3>Personal Accident Insurance</h3>
+                    <p>Comprehensive worldwide safety covering temporary or permanent disabilities and sudden accidental emergencies.</p>
+                </div>
+                <!-- Card 8 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                    </div>
+                    <h3>Cashless Hospitalization</h3>
+                    <p>Direct billing settlements across a wide network of local multi-specialty medical clinics inside Madurai.</p>
+                </div>
+                <!-- Card 9 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 3a9 9 0 0 0-9 9c0 1.8.5 3.5 1.5 5l-1.5 4 4.1-1.5c1.4 1 3.1 1.5 4.9 1.5a9 9 0 0 0 9-9 9 9 0 0 0-9-9z"/></svg>
+                    </div>
+                    <h3>Maternity Coverage</h3>
+                    <p>Securing baby delivery expenses alongside customized early vaccination covers for the newborn baby.</p>
+                </div>
+                <!-- Card 10 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+                    </div>
+                    <h3>Health Check-up Benefits</h3>
+                    <p>Complimentary yearly comprehensive wellness checks to identify health indices early.</p>
+                </div>
+                <!-- Card 11 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12A10 10 0 0 0 12 22A10 10 0 0 0 22 12A10 10 0 0 0 12 2M12 4A8 8 0 0 1 20 12A8 8 0 0 1 12 20A8 8 0 0 1 4 12A8 8 0 0 1 12 4M12 6A6 6 0 0 0 6 12A6 6 0 0 0 12 18A6 6 0 0 0 18 12A6 6 0 0 0 12 6Z"/></svg>
+                    </div>
+                    <h3>Wellness Programs</h3>
+                    <p>Earn premium discounts and structural renewals by exhibiting excellent active physical health habits.</p>
+                </div>
+                <!-- Card 12 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+                    </div>
+                    <h3>Telemedicine Services</h3>
+                    <p>24/7 unlimited access to certified health specialists right from your domestic mobile environment.</p>
+                </div>
+                <!-- Card 13 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    </div>
+                    <h3>Claim Assistance</h3>
+                    <p>Step-by-step guidance in completing your claims seamlessly, backed by our professional expertise.</p>
+                </div>
+                <!-- Card 14 -->
+                <div class="service-card">
+                    <div class="service-icon-box star-icon">
+                        <svg viewBox="0 0 24 24" class="svg-service"><path fill="currentColor" d="M19 12h-2v3h-3v2h5v-5zM7 12h2V9h3V7H7v5zM20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12z"/></svg>
+                    </div>
+                    <h3>Renewal Support</h3>
+                    <p>Timely structural alerts and guidance to ensure your health covers never expire.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ADDITIONAL SERVICES -->
+    <section class="additional-services-section" id="additional-services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">EXTRA SUPPORT</span>
+                <h2 class="section-title">Additional Professional Services</h2>
+                <p class="section-subtitle">Going beyond simple sales—we provide complete end-to-end operational servicing for all your portfolio concerns.</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="additional-grid">
+                <!-- Card 1 -->
+                <div class="add-card">
+                    <div class="add-num">01</div>
+                    <h3>Policy Consultation</h3>
+                    <p>Free critical auditing of your active policy documents to spot gaps or redundant coverages.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="add-card">
+                    <div class="add-num">02</div>
+                    <h3>Financial Planning</h3>
+                    <p>Structuring your cash reserves across balanced risk parameters to hit future target goals safely.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="add-card">
+                    <div class="add-num">03</div>
+                    <h3>Health Insurance Planning</h3>
+                    <p>Determining your family's dynamic health risk profile to draft modern co-pay structures.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="add-card">
+                    <div class="add-num">04</div>
+                    <h3>Premium Collection Guidance</h3>
+                    <p>Step-by-step assistance in establishing automatic mandate systems using your banks.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="add-card">
+                    <div class="add-num">05</div>
+                    <h3>KYC Assistance</h3>
+                    <p>Simplifying updates for phone numbers, pan cards, or local address details on databases.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="add-card">
+                    <div class="add-num">06</div>
+                    <h3>Policy Servicing</h3>
+                    <p>Continuous monitoring of loan applications, survival benefits, or dynamic alterations.</p>
+                </div>
+                <!-- Card 7 -->
+                <div class="add-card">
+                    <div class="add-num">07</div>
+                    <h3>Claim Settlement Support</h3>
+                    <p>Personal oversight on critical document compliance to ensure swift claim approvals.</p>
+                </div>
+                <!-- Card 8 -->
+                <div class="add-card">
+                    <div class="add-num">08</div>
+                    <h3>Policy Revival</h3>
+                    <p>Negotiating revival structures to reactivate long-term expired protection schemes.</p>
+                </div>
+                <!-- Card 9 -->
+                <div class="add-card">
+                    <div class="add-num">09</div>
+                    <h3>Family Protection Planning</h3>
+                    <p>Creating customized portfolios based on liability calculations to support dependents.</p>
+                </div>
+                <!-- Card 10 -->
+                <div class="add-card">
+                    <div class="add-num">10</div>
+                    <h3>Retirement Planning</h3>
+                    <p>Constructing inflation-adjusted income maps using pension strategies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE US -->
+    <section class="why-us-section" id="why-choose-us">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">OUR STRENGTHS</span>
+                <h2 class="section-title">Why Choose GANESAN ASSOCIATES?</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="why-us-grid">
+                <div class="why-left">
+                    <div class="why-item">
+                        <div class="why-icon">✔️</div>
+                        <div class="why-info">
+                            <h4>Trusted Insurance Advisor</h4>
+                            <p>Prestige LIC D.M. Club Member credential showing excellent local industry standing in Madurai.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">✔️</div>
+                        <div class="why-info">
+                            <h4>Personalized Guidance</h4>
+                            <p>No generic formulas. Every single coverage represents customized analysis of actual family requirements.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">✔️</div>
+                        <div class="why-info">
+                            <h4>Quick Claim Assistance</h4>
+                            <p>Direct localized support to families when processing complex medical or life claims.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">✔️</div>
+                        <div class="why-info">
+                            <h4>Family Financial Protection</h4>
+                            <p>Strong focus on securing absolute safety parameters before investing capital.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">✔️</div>
+                        <div class="why-info">
+                            <h4>LIC & Star Health Expertise</h4>
+                            <p>Complete product knowledge of India's two biggest names in life and health sectors.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">✔️</div>
+                        <div class="why-info">
+                            <h4>Dedicated Customer Support</h4>
+                            <p>Swift resolutions for all your queries via continuous phone and WhatsApp channels.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-right">
+                    <div class="achievement-featured-card">
+                        <img src="images/achievement_dm_club.jpg" alt="LIC First Time Achievement 100 Policy Changing Gamer" class="feat-badge-img">
+                        <div class="badge-tag">LIC First Time Achievement</div>
+                        <h3>100 Policy Changing Gamer Award</h3>
+                        <p>A testimony of dedicated advisory excellence, delivering life covers to hundreds of families in record schedules.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CLIENT GALLERY (CREDENTIALS) -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">PROOF OF TRUST</span>
+                <h2 class="section-title">Client Gallery & Achievements</h2>
+                <p class="section-subtitle">Real moments representing verified achievements, office interactions, and client relations built across Madurai.</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Photo 1 -->
+                <div class="gallery-item" data-index="0" data-src="images/profile_card.jpg">
+                    <img src="images/profile_card.jpg" alt="S. Ganesh Murugan - LIC & Star Health Insurance Advisor Portrait" class="gal-img">
+                    <div class="gallery-overlay">
+                        <span class="zoom-btn">+</span>
+                        <div class="gal-meta">
+                            <h4>S. Ganesh Murugan</h4>
+                            <p>Professional Profile Card</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 2 -->
+                <div class="gallery-item" data-index="1" data-src="images/achievement_dm_club.jpg">
+                    <img src="images/achievement_dm_club.jpg" alt="Outstanding Performance Award Certificate - 100 Policy Achievement Gamer" class="gal-img">
+                    <div class="gallery-overlay">
+                        <span class="zoom-btn">+</span>
+                        <div class="gal-meta">
+                            <h4>Outstanding Achievement Poster</h4>
+                            <p>100 Policy Changing Gamer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 3 -->
+                <div class="gallery-item" data-index="2" data-src="images/madurai_achievers_award.jpg">
+                    <img src="images/madurai_achievers_award.jpg" alt="Madurai Achievers Club Welcomes You All - Award Ceremony Presenting to Ganesh Murugan" class="gal-img">
+                    <div class="gallery-overlay">
+                        <span class="zoom-btn">+</span>
+                        <div class="gal-meta">
+                            <h4>Madurai Achievers' Club</h4>
+                            <p>Award Ceremony Recognition</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 4 -->
+                <div class="gallery-item" data-index="3" data-src="images/office_group.jpg">
+                    <img src="images/office_group.jpg" alt="Office team photo inside Madurai office branch location" class="gal-img">
+                    <div class="gallery-overlay">
+                        <span class="zoom-btn">+</span>
+                        <div class="gal-meta">
+                            <h4>Office Team Picture</h4>
+                            <p>TVS Nagar Office Branch</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOM GALLERY LIGHTBOX MODAL -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous Image">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- 8. TESTIMONIALS SECTION -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">CLIENT VOICE</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Card 1 -->
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="test-text">"Ganesan Associates provided excellent guidance for my family's financial and life insurance planning. Highly recommend their personalized services!"</p>
+                    <div class="test-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>Madurai Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="test-text">"Very supportive during our medical claim settlement process. They stood by us, handled all hospital coordination, and cleared cashless limits swiftly."</p>
+                    <div class="test-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <h4>Meenakshi Sundaram</h4>
+                            <p>Retired Teacher, Palanganatham</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="test-text">"Outstanding service! Very professional approach, highly transparent calculations, and extremely timely premium payment alerts."</p>
+                    <div class="test-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Ananthakrishnan L.</h4>
+                            <p>IT Specialist, TVS Nagar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">GET IN TOUCH</span>
+                <h2 class="section-title">Schedule A Free Consultation</h2>
+                <p class="section-subtitle">Reach out to us directly or fill out the secure form to discuss your protection objectives.</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Left: Info & Map -->
+                <div class="contact-info-area">
+                    <div class="info-card">
+                        <h3>Contact Information</h3>
+                        <p class="info-lead">We are always ready to assist you. Call or visit our office.</p>
+                        
+                        <div class="info-links">
+                            <div class="info-link-item">
+                                <span class="info-icon">📞</span>
+                                <div class="info-text">
+                                    <h4>Call Us Directly</h4>
+                                    <p><a href="tel:+919171938991">+91 91719 38991</a></p>
+                                    <p><a href="tel:+919843720304">+91 98437 20304</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-link-item">
+                                <span class="info-icon">💬</span>
+                                <div class="info-text">
+                                    <h4>WhatsApp Support</h4>
+                                    <p><a href="https://wa.me/9171938991?text=Hello,%20I'd%20like%20to%20consult%20on%20insurance%20policies." target="_blank">Chat with Advisor (+91 9171938991)</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-link-item">
+                                <span class="info-icon">📍</span>
+                                <div class="info-text">
+                                    <h4>Office Address</h4>
+                                    <p>148, Srinivasa Road, TVS Nagar,<br>
+                                    Near Magil Chit Funds, Palanganatham,<br>
+                                    Madurai – 625003, Tamil Nadu, India.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map container -->
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.3479634700084!2d78.09459521124436!3d9.904875390159495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c5ee3c048bc3%3A0xe541620fa94bf557!2sSrinivasa%20Rd%2C%20TVS%20Nagar%2C%20Palanganatham%2C%20Madurai%2C%20Tamil%20Nadu%20625003!5e0!3m2!1sen!2sin!4v1717250000000!5m2!1sen!2sin" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div class="contact-form-area">
+                    <form class="contact-form" id="insuranceForm">
+                        <h3>Send A Message</h3>
+                        <p>Fill out this form and our senior advisor will contact you within 24 hours.</p>
+                        
+                        <div class="form-group">
+                            <label for="formName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="formName" name="name" placeholder="Enter your full name" required>
+                            <span class="error-msg" id="nameError">Please enter your name</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formPhone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="formPhone" name="phone" placeholder="Enter 10-digit mobile number" required>
+                            <span class="error-msg" id="phoneError">Please enter a valid 10-digit phone number</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formRequirement">Insurance Requirement <span class="required">*</span></label>
+                            <select id="formRequirement" name="requirement" required>
+                                <option value="" disabled selected>Select Your Requirement</option>
+                                <option value="LIC Life Insurance">LIC Life Insurance (Protection/Savings)</option>
+                                <option value="LIC Child Education Plan">LIC Child Education & Marriage Plan</option>
+                                <option value="LIC Retirement & Pension Plan">LIC Retirement & Pension Plan</option>
+                                <option value="Star Health Individual Plan">Star Health Individual Insurance</option>
+                                <option value="Star Health Family Floater">Star Health Family Floater Cover</option>
+                                <option value="Star Senior Citizen Health Plan">Star Senior Citizen Health Cover</option>
+                                <option value="Policy Servicing & Consultation">Policy Servicing / Consultation / KYC</option>
+                                <option value="Claim Settlement Assistance">Claim Settlement Assistance</option>
+                                <option value="Other Financial Service">Other Insurance / Service</option>
+                            </select>
+                            <span class="error-msg" id="reqError">Please select a service requirement</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-submit" id="submitBtn">
+                            <span class="btn-text">Submit Request</span>
+                            <div class="spinner" id="formSpinner"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM SUCCESS OVERLAY MODAL -->
+    <div class="success-modal" id="successModal">
+        <div class="success-modal-content">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24" class="svg-success-check"><path fill="currentColor" d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"/></svg>
+            </div>
+            
+            <h2>Request Submitted Successfully!</h2>
+            <p>Thank you for choosing <strong>GANESAN ASSOCIATES</strong>. Our senior advisory representative, <strong>S. Ganesh Murugan</strong>, will call you on the number provided shortly.</p>
+            
+            <div class="success-modal-actions">
+                <a href="https://wa.me/9171938991?text=Hello%20Ganesan%20Associates,%20I%20just%20submitted%20a%20consultation%20request%20on%20your%20website.%20Please%20advise%20further." target="_blank" class="btn btn-whatsapp-success">
+                    <svg viewBox="0 0 24 24" class="icon-wa"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-3.53 4.86c-.2-.45-.4-.46-.59-.47-.15-.01-.33-.01-.51-.01-.18 0-.47.07-.72.34-.25.27-.96.94-.96 2.3 0 1.36.99 2.67 1.13 2.86.14.19 1.95 2.97 4.72 4.17.66.29 1.17.46 1.57.59.66.21 1.26.18 1.73.11.53-.08 1.63-.66 1.86-1.3.23-.64.23-1.18.16-1.3-.07-.11-.27-.18-.57-.33-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.42-1.49-.89-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.34.45-.51.15-.17.2-.29.3-.49.1-.2.05-.38-.02-.53-.07-.15-.59-1.42-.81-1.97z"/></svg>
+                    <span>Instant WhatsApp Connect</span>
+                </a>
+                <button class="btn btn-close-modal" id="successModalCloseBtn">Go Back to Website</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-widget brand-widget">
+                <h3>GANESAN ASSOCIATES</h3>
+                <p class="tagline">"Your Trusted Partner for Life & Health Insurance Solutions"</p>
+                <p class="desc">Active LIC D.M. Club Member offering comprehensive risk cover advisory and localized claim settlement guidance in Madurai.</p>
+            </div>
+            
+            <div class="footer-widget links-widget">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#gallery">Client Gallery</a></li>
+                    <li><a href="#why-choose-us">Why Choose Us</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-widget services-widget">
+                <h4>Primary Services</h4>
+                <ul>
+                    <li><a href="#lic-services">LIC Life Protection</a></li>
+                    <li><a href="#lic-services">LIC Children Pension Plans</a></li>
+                    <li><a href="#health-services">Star Individual Health Cover</a></li>
+                    <li><a href="#health-services">Star Family Floater Plans</a></li>
+                    <li><a href="#additional-services">Policy Claims Servicing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-widget contact-widget">
+                <h4>Office Contacts</h4>
+                <p>📍 148, Srinivasa Road, TVS Nagar, Near Magil Chit Funds, Palanganatham, Madurai – 625003.</p>
+                <p class="phone-link">📞 <a href="tel:+919171938991">91719 38991</a></p>
+                <p class="phone-link">📞 <a href="tel:+919843720304">98437 20304</a></p>
+                <p class="wa-link">💬 <a href="https://wa.me/9171938991" target="_blank">WhatsApp: 91719 38991</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 GANESAN ASSOCIATES. All Rights Reserved. LIC & STAR HEALTH INSURANCE SERVICES.</p>
+                <p class="designed">Designed by <span style="color: var(--secondary); font-weight: 700;">Joy Digital</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="backToTop" aria-label="Scroll back to top">&#10148;</button>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/9171938991?text=Hello%20Ganesan%20Associates,%20I'm%20browsing%20your%20website%20and%20need%20a%20free%20insurance%20consultation." class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" class="wa-float-icon"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-3.53 4.86c-.2-.45-.4-.46-.59-.47-.15-.01-.33-.01-.51-.01-.18 0-.47.07-.72.34-.25.27-.96.94-.96 2.3 0 1.36.99 2.67 1.13 2.86.14.19 1.95 2.97 4.72 4.17.66.29 1.17.46 1.57.59.66.21 1.26.18 1.73.11.53-.08 1.63-.66 1.86-1.3.23-.64.23-1.18.16-1.3-.07-.11-.27-.18-.57-.33-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.42-1.49-.89-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.34.45-.51.15-.17.2-.29.3-.49.1-.2.05-.38-.02-.53-.07-.15-.59-1.42-.81-1.97z"/></svg>
+        <span class="wa-tooltip">Quick Advisor Connect</span>
+    </a>
+
+    <!-- MOBILE STICKY BOTTOM BAR FOR QUICK ENQUIRY -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:+919171938991" class="sticky-bar-item call-item">
+            <svg class="sticky-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+            <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/9171938991?text=Hello%20Ganesan%20Associates,%20I'd%20like%20to%20enquire%20about%20your%20LIC%20and%20Star%20Health%20insurance%20services." target="_blank" class="sticky-bar-item whatsapp-item">
+            <svg class="sticky-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-3.53 4.86c-.2-.45-.4-.46-.59-.47-.15-.01-.33-.01-.51-.01-.18 0-.47.07-.72.34-.25.27-.96.94-.96 2.3 0 1.36.99 2.67 1.13 2.86.14.19 1.95 2.97 4.72 4.17.66.29 1.17.46 1.57.59.66.21 1.26.18 1.73.11.53-.08 1.63-.66 1.86-1.3.23-.64.23-1.18.16-1.3-.07-.11-.27-.18-.57-.33-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.42-1.49-.89-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.34.45-.51.15-.17.2-.29.3-.49.1-.2.05-.38-.02-.53-.07-.15-.59-1.42-.81-1.97z"/></svg>
+            <span>WhatsApp</span>
+        </a>
+        <a href="mailto:ganeshmuruganlic@gmail.com?subject=GANESAN%20ASSOCIATES%20Insurance%20Inquiry&body=Hello%20Ganesan%20Associates,%20I'd%20like%20to%20consult%20on%20insurance%20policies." class="sticky-bar-item mail-item">
+            <svg class="sticky-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/></svg>
+            <span>Email Us</span>
+        </a>
+    </div>
+
+    <!-- Core Script -->
+    <script src="app.js"></script>
+</body>
+</html>
