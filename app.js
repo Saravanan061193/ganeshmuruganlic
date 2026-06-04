@@ -1,5 +1,28 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+    // Check if redirecting back after a successful form submission
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('success') === 'true') {
+        const nameVal = urlParams.get('name') || '';
+        const phoneVal = urlParams.get('phone') || '';
+        const reqVal = urlParams.get('req') || '';
+        
+        const waMsg = `Hello S. Ganesh Murugan,\nI just submitted a consultation request on your website.\n\n*Inquiry Details:*\n*Name:* ${nameVal}\n*Phone:* ${phoneVal}\n*Requirement:* ${reqVal}\n\nPlease contact me soon.`;
+        const waSuccessBtn = document.querySelector('.btn-whatsapp-success');
+        if (waSuccessBtn) {
+            waSuccessBtn.href = `https://wa.me/9171938991?text=${encodeURIComponent(waMsg)}`;
+        }
+
+        const successModal = document.getElementById('successModal');
+        if (successModal) {
+            successModal.classList.add('active');
+            document.body.classList.add('overflow-hidden');
+        }
+        
+        // Clean the URL query params so they don't reappear on reload
+        window.history.replaceState({}, document.title, window.location.pathname);
+    }
+
     /* ==========================================================================
        1. STICKY HEADER & BACK TO TOP BUTTON
        ========================================================================== */
@@ -186,8 +209,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     insuranceForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
         let isValid = true;
         
         // 1. Validate Name
@@ -210,9 +231,12 @@ document.addEventListener('DOMContentLoaded', () => {
             isValid = false;
         }
 
-        if (!isValid) return;
+        if (!isValid) {
+            e.preventDefault();
+            return;
+        }
 
-        // Visual loading simulation
+        // Show loading spinner
         submitBtn.classList.add('loading');
         submitBtn.disabled = true;
 
@@ -220,34 +244,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const phoneVal = formPhone.value.trim().replace(/\s+/g, '');
         const reqVal = formRequirement.value;
 
-        setTimeout(() => {
-            // Remove loading indicators
-            submitBtn.classList.remove('loading');
-            submitBtn.disabled = false;
-            
-            // 1. Trigger formatted Mail client launch
-            const emailSubject = `Insurance Inquiry - ${nameVal}`;
-            const emailBody = `Hello S. Ganesh Murugan,\n\nYou have received a new insurance consultation request from your website:\n\n* Client Name: ${nameVal}\n* Mobile Number: ${phoneVal}\n* Requirement: ${reqVal}\n\nPlease contact this client back as soon as possible.\n\nBest Regards,\nGanesan Associates Portal`;
-            
-            const mailToUrl = `mailto:ganeshmuruganlic@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
-            
-            // Open user's default email client
-            window.location.href = mailToUrl;
-            
-            // 2. Set dynamic direct WhatsApp link on success modal connect button
-            const waMsg = `Hello S. Ganesh Murugan,\nI just submitted a consultation request on your website.\n\n*Inquiry Details:*\n*Name:* ${nameVal}\n*Phone:* ${phoneVal}\n*Requirement:* ${reqVal}\n\nPlease contact me soon.`;
-            const waSuccessBtn = document.querySelector('.btn-whatsapp-success');
-            if (waSuccessBtn) {
-                waSuccessBtn.href = `https://wa.me/9171938991?text=${encodeURIComponent(waMsg)}`;
-            }
-
-            // Clear inputs
-            insuranceForm.reset();
-            
-            // Display success modal overlay
-            successModal.classList.add('active');
-            document.body.classList.add('overflow-hidden');
-        }, 1200);
+        // Construct dynamic redirect URL for _next parameter
+        const currentUrl = window.location.href.split('?')[0];
+        const nextUrl = `${currentUrl}?success=true&name=${encodeURIComponent(nameVal)}&phone=${encodeURIComponent(phoneVal)}&req=${encodeURIComponent(reqVal)}`;
+        document.getElementById('formSubmitNext').value = nextUrl;
     });
 
     // Close success overlay handlers

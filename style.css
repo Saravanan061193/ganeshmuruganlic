@@ -1517,7 +1517,7 @@ img {
     margin-bottom: 12px;
 }
 
-.contact-widget .phone-link, .contact-widget .wa-link {
+.contact-widget .phone-link, .contact-widget .wa-link, .contact-widget .mail-link {
     font-weight: 700;
 }
 
@@ -1547,6 +1547,18 @@ img {
 .designed {
     font-size: 0.8rem;
     color: var(--secondary);
+}
+
+.designed a {
+    color: var(--secondary);
+    font-weight: 700;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.designed a:hover {
+    color: var(--bg-white);
+    text-decoration: underline;
 }
 
 /* ==========================================================================
@@ -1628,6 +1640,56 @@ img {
 }
 
 .floating-wa:hover .wa-tooltip {
+    opacity: 1;
+    left: 65px;
+}
+
+/* Floating Email */
+.floating-mail {
+    position: fixed;
+    bottom: 95px;
+    left: 30px;
+    background-color: var(--primary-light);
+    color: var(--bg-white);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+    transition: var(--transition);
+}
+
+.mail-float-icon {
+    width: 28px;
+    height: 28px;
+}
+
+.floating-mail:hover {
+    transform: scale(1.08) translateY(-4px);
+    background-color: var(--secondary);
+    color: var(--primary-dark);
+}
+
+.mail-tooltip {
+    position: absolute;
+    left: 70px;
+    background-color: var(--primary-dark);
+    color: var(--bg-white);
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    pointer-events: none;
+    opacity: 0;
+    white-space: nowrap;
+    transition: var(--transition);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.floating-mail:hover .mail-tooltip {
     opacity: 1;
     left: 65px;
 }
@@ -1904,5 +1966,8 @@ img {
     
     .floating-wa, .back-to-top {
         bottom: 80px !important; /* Raises floating buttons to avoid overlaying the sticky bar */
+    }
+    .floating-mail {
+        bottom: 145px !important;
     }
 }
